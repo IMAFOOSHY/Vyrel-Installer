@@ -109,7 +109,8 @@ mkdir -p ~/.local/bin
 ln -sf "$PWD/bin/vyrel" ~/.local/bin/vyrel</code></pre><button class="copy">Copy</button></div></li>
 <li><h3>Close Terminal, open it again, and try it</h3>
 <div class="code"><pre><code>vyrel --version
-vyrel examples/spinning_cube.vyr</code></pre><button class="copy">Copy</button></div><p>A window with a spinning 3D cube should appear.</p></li>
+vyrel examples/spinning_cube.vyr</code></pre><button class="copy">Copy</button></div><p>A window with a spinning 3D cube should appear.</p>
+<div class="note"><b>Tip:</b> to run your own programs, type <code class="i">vyrel yourfile.vyr</code> in Terminal. Double-clicking <code class="i">.vyr</code> files isn’t supported on Chromebooks.</div></li>
 </ol>
 </section>
 
@@ -131,6 +132,9 @@ ln -sf "$PWD/bin/vyrel" ~/.local/bin/vyrel</code></pre><button class="copy">Copy
 <li><h3>Try it</h3>
 <div class="code"><pre><code>vyrel --version
 vyrel examples/spinning_cube.vyr</code></pre><button class="copy">Copy</button></div></li>
+<li><h3>Optional: double-click to run</h3><p>Run this once, from inside the <code class="i">vyrel</code> folder. After that, double-clicking a <code class="i">.vyr</code> file runs it in a terminal window. It works in bash, zsh and fish.</p>
+<div class="code"><pre><code>sh bin/vyrel-desktop-setup</code></pre><button class="copy">Copy</button></div>
+<div class="note"><b>Tip:</b> if double-clicking does nothing, log out and back in once. To undo it, run the same line with <code class="i">--remove</code> on the end.</div></li>
 </ol>
 </section>
 
